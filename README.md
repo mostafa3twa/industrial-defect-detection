@@ -125,7 +125,7 @@ curl -X POST "http://localhost:8000/predict" \
   "category": "bottle",
   "verdict": "DEFECTIVE",
   "anomaly_score": 3.2283,
-  "threshold": 1.8646,
+  "threshold":1.9846,
   "heatmap_png_base64": "iVBORw0KGgo..."
 }
 ```
