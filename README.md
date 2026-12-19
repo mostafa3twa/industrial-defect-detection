@@ -130,6 +130,12 @@ curl -X POST "http://localhost:8000/predict" \
 }
 ```
 
+## Training Notebook
+
+The full training pipeline (feature extraction, memory bank construction, threshold calibration and evaluation) is available in
+[`notebooks/defect_detection_patchcore.ipynb`](notebooks/defect_detection_patchcore.ipynb).
+
+
 ## Dataset
 
 Trained and evaluated on the **bottle** category of [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad), a standard benchmark for industrial anomaly detection. The dataset is not included in this repository because of its size; download it from the official page if you want to retrain.
